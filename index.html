@@ -9,7 +9,7 @@
 <div id="active" hidden><div class="divider"></div><div class="kicker" id="category"></div><strong id="track-title"></strong><p id="track-note" class="note"></p><audio id="audio" controls preload="metadata"></audio><p id="error" class="note" role="status"></p><ol class="tracklist" id="tracks"></ol></div>
 </section><footer>SKAHLUMEN // L’ÉCOLOGIE DU CHAOS</footer></main>
 <script>
-const TRACKS = []; // Ajouter ici les véritables enregistrements : {title:"...", category:"...", description:"...", file:"audio/nom.mp3"}
+const TRACKS = [{"title": "Électro-branche // Brut 01", "category": "Prise brute", "description": "", "file": "electrobranche-brut-01.mp3"}, {"title": "Électro-branche // Brut 02", "category": "Prise brute", "description": "", "file": "electrobranche-brut-02.mp3"}, {"title": "Électro-branche 02", "category": "Archive sonore", "description": "", "file": "electrobranche-02.mp3"}]; // Ajouter ici les véritables enregistrements : {title:"...", category:"...", description:"...", file:"audio/nom.mp3"}
 const audio=document.querySelector('#audio'), active=document.querySelector('#active'), empty=document.querySelector('#empty'), list=document.querySelector('#tracks'), title=document.querySelector('#track-title'), category=document.querySelector('#category'), note=document.querySelector('#track-note'), err=document.querySelector('#error'), player=document.querySelector('.player'), signal=document.querySelector('#signal');
 for(let i=0;i<78;i++){let b=document.createElement('i');b.style.setProperty('--h',(4+34*Math.abs(Math.sin(i*.22)*Math.cos(i*.51)))+'px');b.style.setProperty('--d',(-i*.043)+'s');signal.append(b)}
 let selected=0;
